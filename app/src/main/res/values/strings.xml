@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DocBox</string>
+    <string name="app_subtitle">Offline documents, archives &amp; scanner</string>
+
+    <!-- Navigation & Home -->
+    <string name="action_open">Open file</string>
+    <string name="action_open_sub">PDF, Office, Text, Image</string>
+    <string name="action_scan">Scan to PDF</string>
+    <string name="action_scan_sub">Camera auto-crop &amp; filters</string>
+    <string name="action_new_pdf">New PDF</string>
+    <string name="action_new_pdf_sub">Blank, photos or scans</string>
+    <string name="action_archive">Archives</string>
+    <string name="action_archive_sub">ZIP, 7Z, RAR &amp; AES ZIP</string>
+
+    <string name="recent_files">Recent files</string>
+    <string name="search_recents">Search recent files…</string>
+    <string name="empty_recents_title">No recent files yet</string>
+    <string name="empty_recents_desc">Open a document, scan a page with the camera, or unpack an archive — everything works 100% offline.</string>
+    <string name="remove_recent">Remove from list</string>
+    <string name="open_external">Open in another app</string>
+    <string name="readonly_notice">Opened in read-only mode</string>
+    <string name="legacy_office_notice">Legacy binary format (DOC/XLS/PPT): read-only preview. Use an external office app for full editing.</string>
+    <string name="corrupted_or_large_error">Could not open file: it may be corrupted or exceed safe memory limits.</string>
+
+    <!-- Common Actions -->
+    <string name="back">Back</string>
+    <string name="save">Save</string>
+    <string name="save_as_copy">Save as copy</string>
+    <string name="undo">Undo</string>
+    <string name="redo">Redo</string>
+    <string name="cancel">Cancel</string>
+    <string name="confirm">Confirm</string>
+    <string name="delete">Delete</string>
+    <string name="rotate">Rotate</string>
+    <string name="export_pdf">Export to PDF</string>
+    <string name="export_pdf_notice">Basic offline PDF layout (complex styles may be simplified).</string>
+    <string name="saved_successfully">Saved safely via temp file</string>
+    <string name="draft_restored">Unsaved local draft restored</string>
+    <string name="discard_draft">Discard draft</string>
+    <string name="processing">Processing…</string>
+    <string name="search">Search</string>
+
+    <!-- Settings / Theme / Language / Licenses -->
+    <string name="settings_theme">Theme</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="settings_language">Language</string>
+    <string name="licenses">Open-source licenses</string>
+    <string name="offline_badge">100% Offline • No ads • No tracking</string>
+
+    <!-- PDF -->
+    <string name="pdf_pages">Pages</string>
+    <string name="pdf_search_hint">Search text in PDF…</string>
+    <string name="pdf_bookmark">Bookmark</string>
+    <string name="pdf_annotate_highlight">Highlight</string>
+    <string name="pdf_annotate_draw">Draw</string>
+    <string name="pdf_annotate_text">Text</string>
+    <string name="pdf_annotate_signature">Signature</string>
+    <string name="pdf_annotate_stamp">Stamp</string>
+    <string name="pdf_manage_pages">Manage pages</string>
+    <string name="pdf_merge">Merge PDF</string>
+    <string name="pdf_split">Split range</string>
+    <string name="pdf_page_label">Page %1$d of %2$d</string>
+    <string name="pdf_draw_signature">Draw your signature</string>
+    <string name="pdf_clear">Clear</string>
+    <string name="pdf_enter_text">Enter annotation text</string>
+
+    <!-- Scanner -->
+    <string name="scanner_title">Document Scanner</string>
+    <string name="scanner_camera_rationale">Camera permission is required to scan documents offline.</string>
+    <string name="scanner_grant_camera">Allow camera</string>
+    <string name="scanner_auto_capture">Auto</string>
+    <string name="scanner_batch_mode">Batch</string>
+    <string name="scanner_capture">Capture</string>
+    <string name="scanner_flash">Flash</string>
+    <string name="scanner_hold_steady">Hold steady… capturing</string>
+    <string name="scanner_align_doc">Point camera at a document</string>
+    <string name="scanner_adjust_corners">Adjust corners</string>
+    <string name="scanner_filter_color">Color</string>
+    <string name="scanner_filter_gray">Grayscale</string>
+    <string name="scanner_filter_bw">B&amp;W Copy</string>
+    <string name="scanner_filter_enhance">Enhance Text</string>
+    <string name="scanner_save_new_pdf">Save as New PDF</string>
+    <string name="scanner_append_pdf">Add to Existing PDF</string>
+    <string name="scanner_insert_after">Insert after page</string>
+    <string name="scanner_append_end">At the end</string>
+    <string name="scanner_add_page">Add page</string>
+    <string name="scanner_jpeg_quality">JPEG compression: %1$d%%</string>
+
+    <!-- Archives -->
+    <string name="archive_open">Open archive (ZIP/7Z/RAR)</string>
+    <string name="archive_create_zip">Create ZIP (AES)</string>
+    <string name="archive_extract_all">Extract all</string>
+    <string name="archive_extract_selected">Extract selected (%1$d)</string>
+    <string name="archive_password_required">Password required</string>
+    <string name="archive_enter_password">Enter password</string>
+    <string name="archive_optional_aes">Optional AES-256 password</string>
+    <string name="archive_rar_create_unsupported">RAR creation is closed/proprietary. Creating standard AES-encrypted ZIP instead.</string>
+    <string name="archive_rar5_notice">Only RAR4 extraction is supported by the embedded offline engine.</string>
+    <string name="archive_security_blocked">Security block: Zip Slip path traversal or excessive zip-bomb size detected.</string>
+    <string name="archive_extracted_ok">Extracted %1$d item(s) safely</string>
+
+    <!-- Office & Code Editor -->
+    <string name="office_add_paragraph">Add paragraph</string>
+    <string name="office_add_row">Add row</string>
+    <string name="office_add_col">Add col</string>
+    <string name="office_slide_up">Move up</string>
+    <string name="office_slide_down">Move down</string>
+    <string name="office_delete_slide">Delete slide</string>
+    <string name="office_bold">Bold</string>
+    <string name="office_italic">Italic</string>
+    <string name="office_underline">Underline</string>
+    <string name="office_heading">Heading</string>
+    <string name="office_list">List</string>
+    <string name="office_untouched_preserved">Untouched images, tables &amp; styles are preserved on save.</string>
+
+    <!-- Batch Rename -->
+    <string name="action_batch_rename">Batch rename</string>
+    <string name="action_batch_rename_sub">Prefix, suffix &amp; numbering for files and archives</string>
+    <string name="rename_pick_folder">Pick folder</string>
+    <string name="rename_pick_files">Pick files</string>
+    <string name="rename_prefix">Prefix (before name)</string>
+    <string name="rename_suffix">Suffix (before extension)</string>
+    <string name="rename_find">Find text</string>
+    <string name="rename_replace">Replace with</string>
+    <string name="rename_numbering">Numbering (_01, _02…)</string>
+    <string name="rename_preserve_ext">Keep extension</string>
+    <string name="rename_select_all">Select all</string>
+    <string name="rename_apply">Rename (%1$d)</string>
+    <string name="rename_done">Renamed %1$d file(s)</string>
+    <string name="rename_empty_hint">Choose a folder or select multiple documents and archives to preview new names.</string>
+    <string name="rename_fallback_title">Save renamed copies</string>
+    <string name="rename_fallback_desc">The source file provider does not allow in-place renaming. Pick a destination folder to save renamed copies safely.</string>
+</resources>

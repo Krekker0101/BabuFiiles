@@ -1,0 +1,6 @@
+{
+  "name": "DocBox",
+  "description": "Офлайн-приложение для просмотра и правки документов (PDF, DOCX, XLSX, PPTX, текст), работы с архивами ZIP/7Z/RAR и сканирования камерой в PDF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DocBox</string>
+    <string name="app_subtitle">Ҳуҷҷатҳо, бойгониҳо ва сканер офлайн</string>
+
+    <!-- Navigation & Home -->
+    <string name="action_open">Кушодан</string>
+    <string name="action_open_sub">PDF, Office, матн, расм</string>
+    <string name="action_scan">Скан кардан</string>
+    <string name="action_scan_sub">Чорчӯбаи худкор ба PDF</string>
+    <string name="action_new_pdf">PDF-и нав</string>
+    <string name="action_new_pdf_sub">Холӣ, расм ё скан</string>
+    <string name="action_archive">Бойгонӣ</string>
+    <string name="action_archive_sub">ZIP, 7Z, RAR ва рамзи AES</string>
+
+    <string name="recent_files">Файлҳои охирин</string>
+    <string name="search_recents">Ҷустуҷӯ дар охиринҳо…</string>
+    <string name="empty_recents_title">Ҳоло файлҳои охирин нестанд</string>
+    <string name="empty_recents_desc">Ҳуҷҷатро кушоед, бо камера скан кунед ё бойгониро кушоед — ҳамааш бе Интернет кор мекунад.</string>
+    <string name="remove_recent">Аз рӯйхат гирифтан</string>
+    <string name="open_external">Дар барномаи дигар кушодан</string>
+    <string name="readonly_notice">Танҳо барои тамошо кушода шуд</string>
+    <string name="legacy_office_notice">Формати кӯҳна (DOC/XLS/PPT): танҳо тамошо дастрас аст. Барои таҳрир барномаи беруниро истифода баред.</string>
+    <string name="corrupted_or_large_error">Файл кушода нашуд: эҳтимол вайрон аст ё аз меъёри хотира зиёд аст.</string>
+
+    <!-- Common Actions -->
+    <string name="back">Бозгашт</string>
+    <string name="save">Захира</string>
+    <string name="save_as_copy">Ҳамчун нусха</string>
+    <string name="undo">Бекор</string>
+    <string name="redo">Такрор</string>
+    <string name="cancel">Бекор кардан</string>
+    <string name="confirm">Тайёр</string>
+    <string name="delete">Нест кардан</string>
+    <string name="rotate">Гардондан</string>
+    <string name="export_pdf">Ба PDF содир</string>
+    <string name="export_pdf_notice">Содироти оддӣ ба PDF (бе сохтори мураккаб).</string>
+    <string name="saved_successfully">Бо амният тавассути файли муваққатӣ захира шуд</string>
+    <string name="draft_restored">Сиёҳнависи маҳаллӣ барқарор шуд</string>
+    <string name="discard_draft">Партофтан</string>
+    <string name="processing">Коркард…</string>
+    <string name="search">Ҷустуҷӯ</string>
+
+    <!-- Settings / Theme / Language / Licenses -->
+    <string name="settings_theme">Мавзӯъ</string>
+    <string name="theme_system">Системавӣ</string>
+    <string name="theme_light">Равшан</string>
+    <string name="theme_dark">Торик</string>
+    <string name="settings_language">Забон</string>
+    <string name="licenses">Иҷозатномаҳо</string>
+    <string name="offline_badge">100% Офлайн • Бе реклама • Бе пайгирӣ</string>
+
+    <!-- PDF -->
+    <string name="pdf_pages">Саҳифаҳо</string>
+    <string name="pdf_search_hint">Ҷустуҷӯи матн дар PDF…</string>
+    <string name="pdf_bookmark">Хатчӯб</string>
+    <string name="pdf_annotate_highlight">Ҷудокунӣ</string>
+    <string name="pdf_annotate_draw">Расм</string>
+    <string name="pdf_annotate_text">Матн</string>
+    <string name="pdf_annotate_signature">Имзо</string>
+    <string name="pdf_annotate_stamp">Мӯҳр</string>
+    <string name="pdf_manage_pages">Саҳифаҳо</string>
+    <string name="pdf_merge">Якҷоя</string>
+    <string name="pdf_split">Тақсим</string>
+    <string name="pdf_page_label">Саҳ. %1$d аз %2$d</string>
+    <string name="pdf_draw_signature">Имзои худро кашед</string>
+    <string name="pdf_clear">Тоза</string>
+    <string name="pdf_enter_text">Матни қайдро нависед</string>
+
+    <!-- Scanner -->
+    <string name="scanner_title">Сканери ҳуҷҷат</string>
+    <string name="scanner_camera_rationale">Барои скан кардани ҳуҷҷатҳо иҷозати камера лозим аст.</string>
+    <string name="scanner_grant_camera">Иҷозати камера</string>
+    <string name="scanner_auto_capture">Худкор</string>
+    <string name="scanner_batch_mode">Силсила</string>
+    <string name="scanner_capture">Гирифтан</string>
+    <string name="scanner_flash">Дурахш</string>
+    <string name="scanner_hold_steady">Наҷунбед… аксгирӣ</string>
+    <string name="scanner_align_doc">Камераро ба варақ равона кунед</string>
+    <string name="scanner_adjust_corners">Танзими кунҷҳо</string>
+    <string name="scanner_filter_color">Ранга</string>
+    <string name="scanner_filter_gray">Хокистарӣ</string>
+    <string name="scanner_filter_bw">Сиёҳу сафед</string>
+    <string name="scanner_filter_enhance">Матн + соя</string>
+    <string name="scanner_save_new_pdf">PDF-и нав</string>
+    <string name="scanner_append_pdf">Ба PDF илова</string>
+    <string name="scanner_insert_after">Пас аз саҳифаи</string>
+    <string name="scanner_append_end">Ба охири файл</string>
+    <string name="scanner_add_page">Боз саҳ.</string>
+    <string name="scanner_jpeg_quality">Фишурдани JPEG: %1$d%%</string>
+
+    <!-- Archives -->
+    <string name="archive_open">Кушодани бойгонӣ (ZIP/7Z/RAR)</string>
+    <string name="archive_create_zip">Сохтани ZIP (AES)</string>
+    <string name="archive_extract_all">Ҳамаро кушодан</string>
+    <string name="archive_extract_selected">Кушодан (%1$d)</string>
+    <string name="archive_password_required">Рамз лозим аст</string>
+    <string name="archive_enter_password">Рамзро ворид кунед</string>
+    <string name="archive_optional_aes">Рамзи AES-256 (ихтиёрӣ)</string>
+    <string name="archive_rar_create_unsupported">Сохтани RAR имконнопазир аст (формати пӯшида). ZIP бо AES сохта мешавад.</string>
+    <string name="archive_rar5_notice">Танҳо кушодани RAR4 дастгирӣ мешавад.</string>
+    <string name="archive_security_blocked">Бехатарӣ: роҳи ../ (Zip Slip) ё хатари zip-бомба ошкор шуд.</string>
+    <string name="archive_extracted_ok">Бо амният кушода шуд: %1$d</string>
+
+    <!-- Office & Code Editor -->
+    <string name="office_add_paragraph">Сархати нав</string>
+    <string name="office_add_row">+ Сатр</string>
+    <string name="office_add_col">+ Сутун</string>
+    <string name="office_slide_up">Боло</string>
+    <string name="office_slide_down">Поён</string>
+    <string name="office_delete_slide">Нест кардани слайд</string>
+    <string name="office_bold">Ғ</string>
+    <string name="office_italic">К</string>
+    <string name="office_underline">З</string>
+    <string name="office_heading">Сарлавҳа</string>
+    <string name="office_list">Рӯйхат</string>
+    <string name="office_untouched_preserved">Расмҳо, ҷадвалҳо ва услубҳои дигар бе тағйир нигоҳ дошта мешаванд.</string>
+
+    <!-- Batch Rename -->
+    <string name="action_batch_rename">Номгузории гурӯҳӣ</string>
+    <string name="action_batch_rename_sub">Пешванд, пасванд ва рақамгузорӣ барои файлҳо</string>
+    <string name="rename_pick_folder">Интихоби ҷузвдон</string>
+    <string name="rename_pick_files">Интихоби файлҳо</string>
+    <string name="rename_prefix">Пешванд (пеш аз ном)</string>
+    <string name="rename_suffix">Пасванд (пеш аз пасванди файл)</string>
+    <string name="rename_find">Ҷустуҷӯи матн</string>
+    <string name="rename_replace">Иваз кардан ба</string>
+    <string name="rename_numbering">Рақамгузорӣ (_01, _02…)</string>
+    <string name="rename_preserve_ext">Нигоҳ доштани формат</string>
+    <string name="rename_select_all">Интихоби ҳама</string>
+    <string name="rename_apply">Иваз кардан (%1$d)</string>
+    <string name="rename_done">Ном иваз шуд: %1$d</string>
+    <string name="rename_empty_hint">Барои дидани пешнамоиш ҷузвдон ё якчанд ҳуҷҷат ва бойгониро интихоб кунед.</string>
+    <string name="rename_fallback_title">Захираи нусхаҳои навном</string>
+    <string name="rename_fallback_desc">Манбаи файлҳо ивази бевоситаи номро дастгирӣ намекунад. Ҷузвдони дигарро барои захираи нусхаҳо интихоб кунед.</string>
+</resources>

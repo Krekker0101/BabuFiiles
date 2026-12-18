@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DocBox</string>
+    <string name="app_subtitle">Документы, архивы и сканер офлайн</string>
+
+    <!-- Navigation & Home -->
+    <string name="action_open">Открыть</string>
+    <string name="action_open_sub">PDF, Office, текст, фото</string>
+    <string name="action_scan">Сканировать</string>
+    <string name="action_scan_sub">Авторамка и фильтры в PDF</string>
+    <string name="action_new_pdf">Новый PDF</string>
+    <string name="action_new_pdf_sub">Пустой, фото или скан</string>
+    <string name="action_archive">Архив</string>
+    <string name="action_archive_sub">ZIP, 7Z, RAR и пароль AES</string>
+
+    <string name="recent_files">Недавние файлы</string>
+    <string name="search_recents">Поиск по недавним…</string>
+    <string name="empty_recents_title">Пока нет недавних файлов</string>
+    <string name="empty_recents_desc">Откройте документ, отсканируйте страницу камерой или распакуйте архив — всё работает без Интернета.</string>
+    <string name="remove_recent">Убрать из списка</string>
+    <string name="open_external">Открыть во внешней программе</string>
+    <string name="readonly_notice">Открыто только для просмотра</string>
+    <string name="legacy_office_notice">Старый формат (DOC/XLS/PPT): доступен только просмотр. Для полной правки откройте во внешней программе.</string>
+    <string name="corrupted_or_large_error">Не удалось открыть файл: возможно, он повреждён или превышает лимит памяти.</string>
+
+    <!-- Common Actions -->
+    <string name="back">Назад</string>
+    <string name="save">Сохранить</string>
+    <string name="save_as_copy">Сохранить как копию</string>
+    <string name="undo">Отмена</string>
+    <string name="redo">Повтор</string>
+    <string name="cancel">Отмена</string>
+    <string name="confirm">Готово</string>
+    <string name="delete">Удалить</string>
+    <string name="rotate">Повернуть</string>
+    <string name="export_pdf">Экспорт в PDF</string>
+    <string name="export_pdf_notice">Базовый экспорт в PDF без сложной вёрстки.</string>
+    <string name="saved_successfully">Сохранено безопасно через временный файл</string>
+    <string name="draft_restored">Восстановлен черновик</string>
+    <string name="discard_draft">Сбросить</string>
+    <string name="processing">Обработка…</string>
+    <string name="search">Поиск</string>
+
+    <!-- Settings / Theme / Language / Licenses -->
+    <string name="settings_theme">Тема</string>
+    <string name="theme_system">Системная</string>
+    <string name="theme_light">Светлая</string>
+    <string name="theme_dark">Тёмная</string>
+    <string name="settings_language">Язык</string>
+    <string name="licenses">Лицензии библиотек</string>
+    <string name="offline_badge">100% Офлайн • Без рекламы • Без трекинга</string>
+
+    <!-- PDF -->
+    <string name="pdf_pages">Страницы</string>
+    <string name="pdf_search_hint">Поиск текста в PDF…</string>
+    <string name="pdf_bookmark">Закладка</string>
+    <string name="pdf_annotate_highlight">Выделение</string>
+    <string name="pdf_annotate_draw">Рисунок</string>
+    <string name="pdf_annotate_text">Текст</string>
+    <string name="pdf_annotate_signature">Подпись</string>
+    <string name="pdf_annotate_stamp">Штамп</string>
+    <string name="pdf_manage_pages">Страницы</string>
+    <string name="pdf_merge">Объединить</string>
+    <string name="pdf_split">Разделить</string>
+    <string name="pdf_page_label">Стр. %1$d из %2$d</string>
+    <string name="pdf_draw_signature">Нарисуйте подпись</string>
+    <string name="pdf_clear">Очистить</string>
+    <string name="pdf_enter_text">Введите текст заметки</string>
+
+    <!-- Scanner -->
+    <string name="scanner_title">Сканер документов</string>
+    <string name="scanner_camera_rationale">Для сканирования документов в PDF нужен доступ к камере.</string>
+    <string name="scanner_grant_camera">Разрешить камеру</string>
+    <string name="scanner_auto_capture">Авто</string>
+    <string name="scanner_batch_mode">Серия</string>
+    <string name="scanner_capture">Снять</string>
+    <string name="scanner_flash">Вспышка</string>
+    <string name="scanner_hold_steady">Не двигайте… съёмка</string>
+    <string name="scanner_align_doc">Наведите камеру на лист</string>
+    <string name="scanner_adjust_corners">Подгонка углов</string>
+    <string name="scanner_filter_color">Цветной</string>
+    <string name="scanner_filter_gray">Серый</string>
+    <string name="scanner_filter_bw">Ч/Б как копия</string>
+    <string name="scanner_filter_enhance">Текст + тени</string>
+    <string name="scanner_save_new_pdf">Новый PDF</string>
+    <string name="scanner_append_pdf">Добавить в PDF</string>
+    <string name="scanner_insert_after">Вставить после стр.</string>
+    <string name="scanner_append_end">В конец файла</string>
+    <string name="scanner_add_page">Ещё стр.</string>
+    <string name="scanner_jpeg_quality">Сжатие JPEG: %1$d%%</string>
+
+    <!-- Archives -->
+    <string name="archive_open">Открыть архив (ZIP/7Z/RAR)</string>
+    <string name="archive_create_zip">Создать ZIP (AES)</string>
+    <string name="archive_extract_all">Распаковать всё</string>
+    <string name="archive_extract_selected">Распаковать (%1$d)</string>
+    <string name="archive_password_required">Нужен пароль</string>
+    <string name="archive_enter_password">Введите пароль</string>
+    <string name="archive_optional_aes">Пароль AES-256 (необязательно)</string>
+    <string name="archive_rar_create_unsupported">Создание RAR невозможно (закрытый формат). Создаётся ZIP с AES.</string>
+    <string name="archive_rar5_notice">Поддерживается только распаковка RAR4.</string>
+    <string name="archive_security_blocked">Заблокировано: обнаружен путь ../ (Zip Slip) или превышен лимит zip-бомбы.</string>
+    <string name="archive_extracted_ok">Безопасно распаковано: %1$d</string>
+
+    <!-- Office & Code Editor -->
+    <string name="office_add_paragraph">Новый абзац</string>
+    <string name="office_add_row">+ Строка</string>
+    <string name="office_add_col">+ Столбец</string>
+    <string name="office_slide_up">Выше</string>
+    <string name="office_slide_down">Ниже</string>
+    <string name="office_delete_slide">Удалить слайд</string>
+    <string name="office_bold">Ж</string>
+    <string name="office_italic">К</string>
+    <string name="office_underline">Ч</string>
+    <string name="office_heading">Заголовок</string>
+    <string name="office_list">Список</string>
+    <string name="office_untouched_preserved">Нетронутые картинки, таблицы и стили сохраняются без потерь.</string>
+
+    <!-- Batch Rename -->
+    <string name="action_batch_rename">Групповое переименование</string>
+    <string name="action_batch_rename_sub">Префикс, суффикс и нумерация для файлов и архивов</string>
+    <string name="rename_pick_folder">Выбрать папку</string>
+    <string name="rename_pick_files">Выбрать файлы</string>
+    <string name="rename_prefix">Префикс (до имени)</string>
+    <string name="rename_suffix">Суффикс (до расширения)</string>
+    <string name="rename_find">Найти текст</string>
+    <string name="rename_replace">Заменить на</string>
+    <string name="rename_numbering">Нумерация (_01, _02…)</string>
+    <string name="rename_preserve_ext">Сохранять расширение</string>
+    <string name="rename_select_all">Выбрать все</string>
+    <string name="rename_apply">Переименовать (%1$d)</string>
+    <string name="rename_done">Переименовано файлов: %1$d</string>
+    <string name="rename_empty_hint">Выберите папку или несколько документов и архивов для предпросмотра новых имён.</string>
+    <string name="rename_fallback_title">Сохранить переименованные копии</string>
+    <string name="rename_fallback_desc">Источник файлов не поддерживает прямое переименование. Выберите папку назначения для безопасного сохранения копий с новыми именами.</string>
+</resources>
